@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ORQ — Financial Orchestration Layer</title>
+
+  <!-- Apple‑like system font -->
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #0f0f0f;
+      --muted: #6b6b6b;
+      --border: #e6e6e6;
+      --accent: #0a84ff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      background: rgba(255,255,255,0.9);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      z-index: 10;
+    }
+
+    .nav {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 24px;
+    }
+
+    .logo {
+      font-weight: 600;
+      font-size: 18px;
+      letter-spacing: 0.4px;
+    }
+
+    .nav a {
+      margin-left: 24px;
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .nav a:hover {
+      color: var(--text);
+    }
+
+    section {
+      max-width: 1200px;
+      margin: auto;
+      padding: 96px 24px;
+    }
+
+    .hero h1 {
+      font-size: 56px;
+      font-weight: 600;
+      max-width: 900px;
+      letter-spacing: -1px;
+    }
+
+    .hero p {
+      margin-top: 24px;
+      font-size: 20px;
+      color: var(--muted);
+      max-width: 720px;
+    }
+
+    .pill {
+      display: inline-block;
+      margin-bottom: 24px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 32px;
+      margin-top: 64px;
+    }
+
+    .card {
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px;
+      background: #fff;
+    }
+
+    .card h3 {
+      font-size: 20px;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .divider {
+      border-top: 1px solid var(--border);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 48px 24px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    footer div {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 24px;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 38px;
+      }
+
+      .hero p {
+        font-size: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav">
+      <div class="logo">ORQ</div>
+      <nav>
+        <a href="#">Produto</a>
+        <a href="#">Arquitetura</a>
+        <a href="#">Status</a>
+        <a href="#">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <span class="pill">Financial Orchestration Layer</span>
+    <h1>Todo sistema financeiro tem três camadas.<br>ORQ é a que coordena todas.</h1>
+    <p>
+      ORQ não é banco. Não é gateway. Não é adquirente.
+      É a camada de orquestração que conecta quem paga, quem processa
+      e quem precisa escalar sem dependência.
+    </p>
+  </section>
+
+  <section class="divider"></section>
+
+  <section>
+    <div class="grid">
+      <div class="card">
+        <h3>Quem paga</h3>
+        <p>
+          Usuários, clientes, empresas ou sistemas que iniciam um pagamento.
+          ORQ não toca no dinheiro — só no fluxo.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Quem processa</h3>
+        <p>
+          Bancos, gateways, PSPs e adquirentes.
+          ORQ abstrai regras, status, webhooks e falhas.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Quem orquestra</h3>
+        <p>
+          Regras, fallback, visibilidade, roteamento e decisão.
+          Essa camada é a ORQ.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="divider"></section>
+
+  <section>
+    <span class="pill">Estado atual</span>
+    <h1>MVP funcional. Build público.</h1>
+    <p>
+      Backend e frontend operando, webhooks simulados,
+      dashboard ativo e fluxo testável de ponta a ponta.
+      Sem promessa vazia. Só engenharia.
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>O que já existe</h3>
+        <p>
+          API de pagamentos, engine de status,
+          dashboard básico e simulação real de eventos.
+        </p>
+      </div>
+      <div class="card">
+        <h3>O que não existe (ainda)</h3>
+        <p>
+          Produção, compliance, dinheiro real e marketing.
+          Isso vem depois — com critério.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div>
+      <span>© 2026 ORQ</span>
+      <span>Infra first. Sem hype.</span>
+    </div>
+  </footer>
+
+</body>
+</html>
